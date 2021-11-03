@@ -19,7 +19,5 @@ Add use cases of all the sections in our application
 </details>
 
 <details><summary>Web layout and interface from original app(LoFi layout):ab: </summary>
-
+Images to be added later
 </details>
-
-Image to be added later
