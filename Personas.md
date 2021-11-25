@@ -5,7 +5,7 @@
 
 <img src="uploads/6beb3555d25eb61b5be1fe682b928e86/Arun.jfif" alt="Arun Kumar" height="120"/>
 
-Young man,  23 years, introvert
+Young man,  23 years, Introvert
 
 
 Arun has recently completed his bachelors. He wants to advance his career by doing masters. He does not know what courses are offered in the THD university.
@@ -15,7 +15,7 @@ Arun has recently completed his bachelors. He wants to advance his career by doi
 Arun can look for his choice of course from a list of master courses available and apply for admission before the deadline.
 
 
-## Persona for fresher
+## Persona for Fresher
 
 ### Mahesh
 
@@ -29,3 +29,12 @@ Mahesh is a fresher and new to the THD university. He went to the university to 
 
 Mahesh can simply open the navigation tool available in THD website and get the route to his building.
 
+## Persona for Registered user
+
+## Rashmika
+
+<img src="uploads/b80b9b7536d10509165d9108c3fdfae9/Rashmika.jfif" alt="Rashmika" height="120"/>
+
+Women , 28 years, Extrovert
+
+Rashmika is an International tutor at THD university. She wants to inform all the students in the university with the latest events(Sports, parties) and the news (corona rules, virtual/presence lectures).
