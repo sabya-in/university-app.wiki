@@ -38,3 +38,13 @@ Mahesh can simply open the navigation tool available in THD website and get the 
 Women , 28 years, Extrovert
 
 Rashmika is an International tutor at THD university. She wants to inform all the students in the university with the latest events(Sports, parties) and the news (corona rules, virtual/presence lectures).
+
+## Katarina 
+
+<img src="uploads/d3662ede95c75a368ff4a9fb65001368/Katarina.jfif" alt="Katarina" height="120"/>
+
+Katarina has already obtained all the information about his stay abroad on his own.
+
+*Expectations, Goals*: Katarina would like to make an appointment for an individual consultation to receive further information and recommendations (e.g. scholarships).
+
+Katarina can sign up an appointment for individual consultation via an appointment booking tool (e.g. chat).
