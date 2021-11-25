@@ -13,3 +13,19 @@ Arun has recently completed his bachelors. He wants to advance his career by doi
 *Expectations, Goals*: He wants to be informed about various masters courses offered by the university(Course name, No. of credits, Course coordinator, Application deadlines). 
 
 Arun can look for his choice of course from a list of master courses available and apply for admission before the deadline.
+
+
+## Persona for fresher
+
+### Mahesh
+
+<img src="uploads/e7c6a8bd9268d27d250bada8670da06c/Mahesh.jfif" alt="Mahesh" height="120"/>
+
+Young man, 21 years, Introvert
+
+Mahesh is a fresher and new to the THD university. He went to the university to attend the lectures. But he doesn't know where the buildings are located
+
+*Expectations, Goals*: Mahesh wishes to have a navigation tool to find the route to his building.
+
+Mahesh can simply open the navigation tool available in THD website and get the route to his building.
+
