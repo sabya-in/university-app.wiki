@@ -1,6 +1,6 @@
 ## Home Page
 
-![HomaPage](uploads/e7c69a59c705460858a12dbcfadf9787/HomaPage.png)
+![HomePage](uploads/6a95ca7c8efb399c4f2b24d413e3e037/HomePage.png)
 
 ## Login Page
 
