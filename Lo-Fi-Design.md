@@ -8,7 +8,7 @@
 
 ## Registratioon page
 
-
+![registration](uploads/e8b2d0f642848e8357f4c2649fc6c60c/registration.png)
 
 ## Courses Page
 
