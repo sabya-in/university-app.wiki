@@ -1,18 +1,18 @@
 
 ## Persona for International Student
 
-### Arun Kumar
+### James
 
-<img src="uploads/6beb3555d25eb61b5be1fe682b928e86/Arun.jfif" alt="Arun Kumar" height="120"/>
+<img src="uploads/6beb3555d25eb61b5be1fe682b928e86/Arun.jfif" alt="James" height="120"/>
 
-Young man,  23 years, Introvert
+25 year old, Male, Extrovert
 
 
-Arun has recently completed his bachelors. He wants to advance his career by doing masters. He does not know what courses are offered in the THD university.
+James has recently completed his bachelors. He wants to advance his career by doing masters. He does not know what courses are offered in the THD university.
 
 *Expectations, Goals*: He wants to be informed about various masters courses offered by the university(Course name, No. of credits, Course coordinator, Application deadlines). 
 
-Arun can look for his choice of course from a list of master courses available and apply for admission before the deadline.
+James can look for his choice of course from a list of master courses available and apply for admission before the deadline.
 
 
 
@@ -20,7 +20,7 @@ Arun can look for his choice of course from a list of master courses available a
 
 <img src="uploads/e28034238f92ed79b1c27f820c3d37e2/Mahesh.jfif" alt="Robert" height="120"/>
 
-Young man, 21 years, Introvert
+26 year old, Male, Extrovert
 
 Robert is a fresher and new to the THD university. He went to the university to attend the lectures. But he doesn't know where the buildings are located
 
@@ -42,13 +42,15 @@ Monica started doing her Master thesis at the university. Since her thesis is pa
 
 <img src="uploads/b80b9b7536d10509165d9108c3fdfae9/Rashmika.jfif" alt="Rashmika" height="120"/>
 
-Women , 28 years, Extrovert
+27 year old, female, Extrovert
 
 Rashmika is an Exchange student at THD university. She wants to know about the latest events(Sports, parties) and the news (corona rules, virtual/presence lectures).
 
 ## Katarina 
 
 <img src="uploads/d3662ede95c75a368ff4a9fb65001368/Katarina.jfif" alt="Katarina" height="120"/>
+
+21 year old, female, Introvert
 
 Katarina has already obtained all the information about his stay abroad on his own.
 
