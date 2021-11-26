@@ -10,9 +10,6 @@
 
 ![language_switch.vpd](uploads/1dcd26ba8f9bff652e7428c6a5305a59/language_switch.vpd.png)
 
-## Events 
-
-![Events_crud.vpd](uploads/7fb8453926dbefc97d89ad9906850f26/Events_crud.vpd.png)
 
 ## Courses
 
