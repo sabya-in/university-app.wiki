@@ -44,13 +44,13 @@ Monica started doing her Master thesis at the university. Since her thesis is pa
 
 Women , 28 years, Extrovert
 
-Rashmika is an International tutor at THD university. She wants to inform all the students in the university with the latest events(Sports, parties) and the news (corona rules, virtual/presence lectures).
+Rashmika is an Exchange student at THD university. She wants to know about the latest events(Sports, parties) and the news (corona rules, virtual/presence lectures).
 
 ## Katarina 
 
 <img src="uploads/d3662ede95c75a368ff4a9fb65001368/Katarina.jfif" alt="Katarina" height="120"/>
 
-Katarina has already obtained all the information about her stay abroad on her own.
+Katarina has already obtained all the information about his stay abroad on his own.
 
 *Expectations, Goals*: Katarina would like to make an appointment for an individual consultation to receive further information and recommendations (e.g. scholarships).
 
