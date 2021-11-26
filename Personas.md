@@ -46,11 +46,11 @@ Monica started doing her Master thesis at the university. Since her thesis is pa
 
 Rashmika is an Exchange student at THD university. She wants to know about the latest events(Sports, parties) and the news (corona rules, virtual/presence lectures).
 
+## Persona for Outgoing Student
+
 ## Katarina 
 
 <img src="uploads/d3662ede95c75a368ff4a9fb65001368/Katarina.jfif" alt="Katarina" height="120"/>
-
-## Persona for Outgoing Student
 
 21 year old, female, Introvert
 
