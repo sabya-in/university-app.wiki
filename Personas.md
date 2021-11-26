@@ -50,6 +50,8 @@ Rashmika is an Exchange student at THD university. She wants to know about the l
 
 <img src="uploads/d3662ede95c75a368ff4a9fb65001368/Katarina.jfif" alt="Katarina" height="120"/>
 
+## Persona for Outgoing Student
+
 21 year old, female, Introvert
 
 Katarina has already obtained all the information about his stay abroad on his own.
