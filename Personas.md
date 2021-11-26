@@ -50,7 +50,7 @@ Rashmika is an International tutor at THD university. She wants to inform all th
 
 <img src="uploads/d3662ede95c75a368ff4a9fb65001368/Katarina.jfif" alt="Katarina" height="120"/>
 
-Katarina has already obtained all the information about his stay abroad on his own.
+Katarina has already obtained all the information about her stay abroad on her own.
 
 *Expectations, Goals*: Katarina would like to make an appointment for an individual consultation to receive further information and recommendations (e.g. scholarships).
 
