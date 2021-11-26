@@ -1,3 +1,21 @@
 ## User Login
 
-![user_login](uploads/b6684212a8fe38f2e71a090600e8bc37/user_login.png)
+![user_login.vpd](uploads/758392134688d4e72f96ddc91d7b7bb7/user_login.vpd.jpg)
+
+## User Registration
+
+![user_registration.vpd](uploads/19b5fc2bd1bcc19f8b11dce8853f8741/user_registration.vpd.png)
+
+## Language Switch
+
+![language_switch.vpd](uploads/1dcd26ba8f9bff652e7428c6a5305a59/language_switch.vpd.png)
+
+## Events 
+
+![Events_crud.vpd](uploads/7fb8453926dbefc97d89ad9906850f26/Events_crud.vpd.png)
+
+## Courses
+
+![Course_crud_operations.vpd](uploads/77d82be4793df2184b6fd72d2db172fc/Course_crud_operations.vpd.png)
+
+![courses.vpd](uploads/067ba7f02163df5499e9eec799cd5e03/courses.vpd.png)
