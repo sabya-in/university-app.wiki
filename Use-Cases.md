@@ -19,4 +19,4 @@
 
 ## Events
 
-![Events_crud.vpd](uploads/5b116aa25a0086e0a6398e59ae7a386d/Events_crud.vpd.png)
+![Events_crud.vpd](uploads/d837bf1b31dd4b683a3bc4bd65f1eeb6/Events_crud.vpd.png)
