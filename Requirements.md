@@ -33,8 +33,7 @@
 | 9 | Professors should be able to Create / Update / Delete Events  | 
 | 10 | Registered users should be able to view the Events | 3 |
 | 11 | Using the chat function, Registered users can chat with coordinators/professors and also get appointment for future meetings  | 11 |
-| 12 | Navigation system should help the user to navigate through the building in the campus| 
-| 13 | The system should have language switch option | 7 |
-| 14 | The website should follow the THD corporate identity | 10 |
-| 15 | System must have Responsive design - It should work on mobiles as well | 8 |
+| 12 | The system should have language switch option | 7 |
+| 13 | The website should follow the THD corporate identity | 10 |
+| 14 | System must have Responsive design - It should work on mobiles as well | 8 |
 
