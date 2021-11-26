@@ -16,3 +16,7 @@
 ![Course_crud_operations.vpd](uploads/77d82be4793df2184b6fd72d2db172fc/Course_crud_operations.vpd.png)
 
 ![courses.vpd](uploads/067ba7f02163df5499e9eec799cd5e03/courses.vpd.png)
+
+## Events
+
+![Events_crud.vpd](uploads/5b116aa25a0086e0a6398e59ae7a386d/Events_crud.vpd.png)
