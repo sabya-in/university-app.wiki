@@ -30,7 +30,7 @@
 | 6 | All users should be able to view the list of courses offered by the university | 4 |
 | 7 | International tutors  should be able to Create / Update / Delete News  | 2 |
 | 8 | All users should be able to view the News feeds | 2 |
-| 9 | Professors should be able to Create / Update / Delete Events  | 
+| 9 | Professors should be able to Create / Update / Delete Events  | 3 |
 | 10 | Registered users should be able to view the Events | 3 |
 | 11 | Using the chat function, Registered users can chat with coordinators/professors and also get appointment for future meetings  | 11 |
 | 12 | The system should have language switch option | 7 |
