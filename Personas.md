@@ -15,21 +15,28 @@ Arun has recently completed his bachelors. He wants to advance his career by doi
 Arun can look for his choice of course from a list of master courses available and apply for admission before the deadline.
 
 
-## Persona for Fresher
 
-### Mahesh
+### Robert
 
-<img src="uploads/e7c6a8bd9268d27d250bada8670da06c/Mahesh.jfif" alt="Mahesh" height="120"/>
+<img src="uploads/e28034238f92ed79b1c27f820c3d37e2/Mahesh.jfif" alt="Robert" height="120"/>
 
 Young man, 21 years, Introvert
 
-Mahesh is a fresher and new to the THD university. He went to the university to attend the lectures. But he doesn't know where the buildings are located
+Robert is a fresher and new to the THD university. He went to the university to attend the lectures. But he doesn't know where the buildings are located
 
 *Expectations, Goals*: Mahesh wishes to have a navigation tool to find the route to his building.
 
-Mahesh can simply open the navigation tool available in THD website and get the route to his building.
+Robert can simply open the navigation tool available in THD website and get the route to his building.
 
 ## Persona for Registered user
+
+## Monica
+
+<img src="uploads/2597dc1824fe345b98358817139d666b/Monica.jfif" alt="Mahesh" height="120"/>
+
+26 year old, female, Extrovert
+
+Monica started doing her Master thesis at the university. Since her thesis is part of a bigger project, she regularly has to meet with the other students/professors in the university to discuss about the work. For these meetups she wants to book a room at the university. 
 
 ## Rashmika
 
