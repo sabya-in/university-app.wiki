@@ -1,15 +1,16 @@
 ## Home Page
 
-![HomePage](uploads/6a95ca7c8efb399c4f2b24d413e3e037/HomePage.png)
+![MyHomePage.drawio](uploads/74cb754d5f5b7e261763c5c3008db674/MyHomePage.drawio.png)
+
 
 ## Login Page
 
-![login](uploads/32ed748070a106d5e70bb4c5d2e5c3da/login.png)
+![login.drawio](uploads/37af1169f12a166b638a0ad16d4817d4/login.drawio.png)
 
-## Registratioon page
+## Registration page
 
-![registration](uploads/e8b2d0f642848e8357f4c2649fc6c60c/registration.png)
+![registration.drawio](uploads/d0b62e2e5cb0828892d0a94240b8d264/registration.drawio.png)
 
 ## Courses Page
 
-![courses](uploads/2bd9974993779d5233b1ef3115e8a7b4/courses.png)
+![courses.drawio](uploads/3c6d562674bb6b3b2a8afef17e19b0f5/courses.drawio.png)
