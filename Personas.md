@@ -54,7 +54,7 @@ Rashmika is an Exchange student at THD university. She wants to know about the l
 
 21 year old, female, Introvert
 
-Katarina has already obtained all the information about his stay abroad on his own.
+Katarina has already obtained all the information about her stay abroad on her own.
 
 *Expectations, Goals*: Katarina would like to make an appointment for an individual consultation to receive further information and recommendations (e.g. scholarships).
 
