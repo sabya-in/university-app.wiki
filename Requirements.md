@@ -37,4 +37,5 @@
 | 12 | The system should have language switch option | 7 |
 | 13 | The website should follow the THD corporate identity | 10 |
 | 14 | System must have Responsive design - It should work on mobiles as well | 8 |
+| 15 | International students should be able to choose course and check it's location and how to reach there using a map | 12 |
 
