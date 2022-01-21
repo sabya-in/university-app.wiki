@@ -25,5 +25,6 @@ I am currently pursuing Master Applied Computer Science. I have completed the co
 
 ### [1. Requirements](./Requirements)
 ### [2. Personas](./Personas)
-### [3. Use Cases](./Use Cases)
-### [4. Lo Fi Design](./Lo Fi Design)
+### [2. Personas](./Presentation of Features)
+### [4. Use Cases](./Use Cases)
+### [5. Lo Fi Design](./Lo Fi Design)
