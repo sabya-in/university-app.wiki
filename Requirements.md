@@ -13,7 +13,7 @@
 | 9 | Rooms|
 | 10 | Corporate Identity|
 | 11 | chat |
-| 12 | Navigation |
+| 12 | Navigation (course location) |
 
 
 
