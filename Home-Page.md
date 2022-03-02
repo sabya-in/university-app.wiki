@@ -26,5 +26,5 @@ I have experience in backend developement. I have no experience in frontend and 
 ### [1. Requirements](./Requirements)
 ### [2. Personas](./Personas)
 ### [3. Features](./Presentation-of-Features)
-### [4. Use Cases](.//Use-Cases)
-### [5. Lo Fi Design](./Lo Fi Design)
+### [4. Use Cases](./Use-Cases)
+### [5. Lo Fi Design](./Lo-Fi-Design)
